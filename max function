@@ -1,0 +1,10 @@
+The SQL MAX() Function
+The MAX() function returns the largest value of the selected column.
+
+The MAX() function works with numeric, string, and date data types.
+
+MAX ExampleGet your own SQL Server
+Return the highest price in the Price column, in the "Products" table:
+
+SELECT MAX(Price)
+FROM Products;
